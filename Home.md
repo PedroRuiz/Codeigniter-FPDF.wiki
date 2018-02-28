@@ -179,4 +179,6 @@ $config['format'] = FALSE;
 */
 ```
 
-for more information about fpdf [see FPDF manual](http://fpdf.org/)
+For more information about fpdf [see FPDF manual](http://fpdf.org/)
+
+[see a demo](http://code.pedroruizhidalgo.es/ci_fpdf/testpdf)
